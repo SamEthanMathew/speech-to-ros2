@@ -1,0 +1,1 @@
+/home/solotech/ros2_ws/src/SO-100-arm/launch/joint_state_pub_guilaunch.py

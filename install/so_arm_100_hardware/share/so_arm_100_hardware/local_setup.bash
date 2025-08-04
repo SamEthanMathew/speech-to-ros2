@@ -1,0 +1,1 @@
+/home/solotech/ros2_ws/src/build/so_arm_100_hardware/ament_cmake_environment_hooks/local_setup.bash

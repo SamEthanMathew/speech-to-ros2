@@ -1,0 +1,1 @@
+/home/solotech/ros2_ws/src/build/so_100_arm/ament_cmake_core/so_100_armConfig.cmake

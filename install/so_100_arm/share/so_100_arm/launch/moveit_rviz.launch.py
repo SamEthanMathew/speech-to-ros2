@@ -1,0 +1,1 @@
+/home/solotech/ros2_ws/src/SO-100-arm/launch/moveit_rviz.launch.py

@@ -1,0 +1,1 @@
+/home/solotech/ros2_ws/src/SO-100-arm/launch/static_virtual_joint_tfs.launch.py

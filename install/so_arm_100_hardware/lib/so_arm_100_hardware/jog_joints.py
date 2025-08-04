@@ -1,0 +1,1 @@
+/home/solotech/ros2_ws/src/so_arm_100_hardware/scripts/jog_joints.py

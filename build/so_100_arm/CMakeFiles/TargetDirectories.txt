@@ -1,0 +1,9 @@
+/home/solotech/ros2_ws/src/build/so_100_arm/CMakeFiles/uninstall.dir
+/home/solotech/ros2_ws/src/build/so_100_arm/CMakeFiles/so_100_arm_uninstall.dir
+/home/solotech/ros2_ws/src/build/so_100_arm/CMakeFiles/test.dir
+/home/solotech/ros2_ws/src/build/so_100_arm/CMakeFiles/edit_cache.dir
+/home/solotech/ros2_ws/src/build/so_100_arm/CMakeFiles/rebuild_cache.dir
+/home/solotech/ros2_ws/src/build/so_100_arm/CMakeFiles/list_install_components.dir
+/home/solotech/ros2_ws/src/build/so_100_arm/CMakeFiles/install.dir
+/home/solotech/ros2_ws/src/build/so_100_arm/CMakeFiles/install/local.dir
+/home/solotech/ros2_ws/src/build/so_100_arm/CMakeFiles/install/strip.dir
